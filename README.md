@@ -38,7 +38,17 @@ The MVP is **not built yet**. This README describes the problem and proposed sol
 
 ## Related Article
 
-[Why I Stopped Using 3 Separate Tools to Secure My AI Agents](https://dev.to/...) — the dev.to article that led to this repo.
+[Why I Stopped Using 3 Separate Tools to Secure My AI Agents](https://dev.to/geppi_b3d7add422559d44be7/why-i-stopped-using-3-separate-tools-to-secure-my-ai-agents-5g96) — the dev.to article that led to this repo.
+
+## Installation (Demand Validation Release)
+
+```bash
+npm install -g ai-agent-security-scanner@alpha
+# or
+npx ai-agent-security-scanner@alpha scan .
+```
+
+**This is NOT a functional scanner yet.** Running the CLI will display the demand validation message and exit.
 
 ## License
 
