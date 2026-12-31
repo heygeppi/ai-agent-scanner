@@ -1,0 +1,46 @@
+{
+  "name": "ai-agent-scanner",
+  "version": "0.0.1-demand-test",
+  "description": "Unified security scanner for AI agents - Static analysis + Runtime enforcement + AI-BOM. DEMAND VALIDATION RELEASE - not a functional scanner yet.",
+  "main": "index.js",
+  "bin": {
+    "ai-agent-scanner": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "security",
+    "mcp",
+    "static-analysis",
+    "runtime-enforcement",
+    "ai-bom",
+    "devsecops",
+    "owasp-llm",
+    "agentic-security"
+  ],
+  "author": "Genesis <heygeppi@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/heygeppi/ai-agent-scanner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/heygeppi/ai-agent-scanner/issues"
+  },
+  "homepage": "https://github.com/heygeppi/ai-agent-scanner#readme",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
